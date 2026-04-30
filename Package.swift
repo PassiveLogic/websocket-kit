@@ -15,7 +15,7 @@ let package = Package(
     dependencies: [
         // TODO: SM: Note, using async nio io, no other changes in this repo. Probably none needed once I can use a versionized nio.
         // .package(url: "https://github.com/apple/swift-nio.git", from: "2.78.0"),
-        .package(url: "https://github.com/PassiveLogic/swift-nio.git", branch: "feat/swift-wasm-support"),
+        .package(url: "https://github.com/PassiveLogic/swift-nio.git", branch: "feat/khasmPAL-2026"),
 
         .package(url: "https://github.com/apple/swift-nio-extras.git", from: "1.16.0"),
         .package(url: "https://github.com/apple/swift-nio-ssl.git", from: "2.24.0"),
